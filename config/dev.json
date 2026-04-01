@@ -1,0 +1,48 @@
+{
+    "license": "Copyright (C) Skill Works IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skill Works IT <contact@skillworksit.com>, Jan 2023",
+    "mongoDBConnection": "mongodb://localhost:27017/infpp_flightsearch",
+
+    "fromMail": "noreply@indifly365.com",
+    "fromMailPswd": "abkmsyisacbldoum",
+    "mailServerHost": "smtp.gmail.com",
+    "mailServerPort": 587,
+    "paymentsMail": "accounts@indifly365.com",
+    "jwtSecretKey": "INF365!&J*$D@^N-SACust|Prod",
+    "criptoEncryptKey": "A22!&J*$D@^N|INFY#Flgt#AK17|Prod",
+    "dbCriptoEncrypt": "A22!&J*$D@^N|INFDB#Flgt#K17|Prod",
+
+    "mondikRegularHeaders": {"AccessToken": "17631ac5d17e43da864317ccab2e75b8", "Content-Type": "application/json"},
+    "mondikItServeHeaders": {"AccessToken": "886bac36baa14bff8d4cb1e1acbb35fd", "Content-Type": "application/json"},
+    "SearchAccessToken": "17631ac5d17e43da864317ccab2e75b8",
+    "ITServeSearchAccessToken": "886bac36baa14bff8d4cb1e1acbb35fd",
+    "mondieeflightSearchApi": "http://mas.trippro.com/resources/v2/Flights/search",
+
+    "mystiFlySearchApi": "https://restapidemo.myfarebox.com/api/v1/Search/Flight",
+    "mystiFlyAuthorization": "Bearer 9E9530A0-D131-4994-A862-EA3536B48030-2213",
+    "mystFlyTarget": "Test",
+
+    "downTownUsrName": "intecait@thebestagent.pro",
+    "downtownPswrd": "8EYne*dEGL",
+    "downtownAuth": "cGFydG5lcjpPNGt2MFM5TjBwQm5DbXRtMnFnSWZQbDNxY0J1MmZsdw==",
+    "downtownGetTokenAPI": "https://sso-partner.air.stage.thebestagent.pro/oauth/token",
+    "downTownSearchApi": "https://air-partner.air.stage.thebestagent.pro/api/public/v2/search",
+
+    "tboClientId": "ApiIntegrationNew",
+    "tboUsrName": "Inteca",
+    "tboPswrd": "Inteca@1234",
+    "tboGetTokenAPI": "http://api.tektravels.com/SharedServices/SharedData.svc/rest/Authenticate",
+    "tboSearchApi": "http://api.tektravels.com/BookingEngineService_Air/AirService.svc/rest/Search",
+    "getTboToken": "http://192.168.68.156:3111/assets/files/tboToken.json",
+
+    "currencyApi": "http://192.168.68.156:3111/inf365/custs/flights/currency/list/",
+    "getUsdCurrencyPriceDataApi":"http://api.currencylayer.com/live?access_key=5708b4ef11b60f511a6f80b22bc48a60",
+
+    "rPer": 0.85,
+    "aPer": 0.3,
+    "rAmt": 28,
+    "aAmt": 5,
+
+    "apiDomain": "http://192.168.68.156:3118/",
+    "apiUserDomain": "http://192.168.68.156:3115/",
+    "uiDomain": "http://192.168.68.156:4817/#/"
+}

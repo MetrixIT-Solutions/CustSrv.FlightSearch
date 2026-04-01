@@ -1,0 +1,48 @@
+{
+    "license": "Copyright (C) Skill Works IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skill Works IT <contact@skillworksit.com>, Jan 2023",
+    "mongoDBConnection": "mongodb://localhost:8117/inf36510709_flightsearch",
+
+    "fromMail": "noreply@indifly365.com",
+    "fromMailPswd": "abkmsyisacbldoum",
+    "mailServerHost": "smtp.gmail.com",
+    "mailServerPort": 587,
+    "paymentsMail": "accounts@indifly365.com",
+    "jwtSecretKey": "INF365!&J*$D@^N-SACust|Prod",
+    "criptoEncryptKey": "A22!&J*$D@^N|INFY#Flgt#AK17|Prod",
+    "dbCriptoEncrypt": "A22!&J*$D@^N|INFDB#Flgt#K17|Prod",
+
+    "mondikRegularHeaders": {"AccessToken": "17631ac5d17e43da864317ccab2e75b8", "Content-Type": "application/json"},
+    "mondikItServeHeaders": {"AccessToken": "886bac36baa14bff8d4cb1e1acbb35fd", "Content-Type": "application/json"},
+    "SearchAccessToken": "17631ac5d17e43da864317ccab2e75b8",
+    "ITServeSearchAccessToken": "886bac36baa14bff8d4cb1e1acbb35fd",
+    "mondieeflightSearchApi": "http://mas.trippro.com/resources/v2/Flights/search",
+
+    "mystiFlySearchApi": "https://restapi.myfarebox.com/api/v1/Search/Flight",
+    "mystiFlyAuthorization": "Bearer B686D03F-B64A-4FC2-BF04-F7DF0A2608DA-51607",
+    "mystFlyTarget": "Production",
+
+    "downTownUsrName": "support@indifly365.com",
+    "downtownPswrd": "Swit@Inf365",
+    "downtownAuth": "aW50ZWNhaXQ6QUZyRGNROHlpTVVyTWwzbkc4WjROT2gwTlZSTDMzcEY=",
+    "downtownGetTokenAPI": "https://auth.thebestagent.pro/oauth/token",
+    "downTownSearchApi": "https://air.thebestagent.pro/api/public/v2/search",
+
+    "tboClientId": "tboprod",
+    "tboUsrName": "HYDI113",
+    "tboPswrd": "Soluti@n#3/HYD#",
+    "tboGetTokenAPI": "https://api.travelboutiqueonline.com/SharedAPI/SharedData.svc/rest/Authenticate",
+    "tboSearchApi": "https://tboapi.travelboutiqueonline.com/AirAPI_V10/AirService.svc/rest/Search",
+    "getTboToken": "http://infapisrch.skillworksit.com/flightscout/assets/files/tboToken.json",
+
+    "currencyApi": "https://infapisrch.indifly365.com/flightscout/inf365/custs/flights/currency/list/",
+    "getUsdCurrencyPriceDataApi":"http://api.currencylayer.com/live?access_key=5708b4ef11b60f511a6f80b22bc48a60",
+
+    "rPer": 0.85,
+    "aPer": 0.3,
+    "rAmt": 28,
+    "aAmt": 5,
+
+    "apiDomain": "https://infapisrch.indifly365.com/flightsearch/",
+    "apiUserDomain": "https://infapi.indifly365.com/users/",
+    "uiDomain": "https://indifly365.com/#/"
+}

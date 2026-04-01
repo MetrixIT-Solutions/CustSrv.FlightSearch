@@ -1,0 +1,22 @@
+{
+    "license": "Copyright (C) Skill Works IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skill Works IT <contact@skillworksit.com>, Jan 2023",
+
+    "200": "Success",
+    "204": "No data found",
+    "203": "Payment link has been expired",
+
+    "100": "Invalid credentials",
+    "190": "Token Expired",
+    "191": "Invalid Token",
+    "192": "Token is required",
+    "193": "You do not have access",
+    "194": "Delete Trx failed",
+    "195": "Update Trx failed",
+    "196": "Save Trx failed",
+    "197": "Provide required field(s) data",
+    "198": "Record already exist",
+    "199": "An un-known error occurred on the server side",
+    "201": "Keys Passed in the request is already expired. Please pass valid keys",
+    "202": "Itinerary expired or invalid"
+
+}
